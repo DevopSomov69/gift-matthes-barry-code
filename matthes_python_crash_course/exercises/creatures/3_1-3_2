@@ -1,0 +1,4 @@
+names = ['Gebels', 'Hitler', 'Gerring']
+print(names[2])
+message = f"Heil, {names[1]}"
+print(message) 
